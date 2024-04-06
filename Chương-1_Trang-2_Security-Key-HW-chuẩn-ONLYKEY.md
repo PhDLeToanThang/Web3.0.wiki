@@ -1,4 +1,4 @@
-#ONLYKEY Làm thế nào nó hoạt động
+# ONLYKEY Làm thế nào nó hoạt động
 
 **Lý lịch**
 
@@ -9,7 +9,7 @@ Nếu tất cả mật khẩu của bạn đều được lưu trữ trên máy 
 Người sáng lập OnlyKey Tim Steiner
 CISSP-ISSAP, OSCP, CEH
 
-#OnlyKey khác biệt như thế nào
+# OnlyKey khác biệt như thế nào
 
 **SỰ HIỆN DIỆN CỦA NGƯỜI DÙNG VẬT LÝ**
 OnlyKey được phát triển bởi đội ngũ chuyên gia bảo mật và hacker mũ trắng nhằm ngăn chặn các hacker độc hại. Một điều mà tin tặc và phần mềm độc hại trên máy tính không thể làm là chạm vào vật lý.
