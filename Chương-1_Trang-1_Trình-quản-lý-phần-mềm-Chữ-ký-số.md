@@ -26,3 +26,22 @@
   - Đăng ký chứng chỉ Windows gốc
   - Quản lý mã PIN
   - Xác thực thẻ thông minh
+
+**Giới thiệu đôi nét về Yubikey Manager:**
+
+https://www.yubico.com/support/download/yubikey-manager/#h-downloads
+
+Sử dụng Trình quản lý YubiKey để định cấu hình chức năng FIDO2, OTP và PIV trên YubiKey của bạn trên hệ điều hành Windows, macOS và Linux. 
+Công cụ này hoạt động với mọi YubiKey hiện được hỗ trợ. 
+Bạn cũng có thể sử dụng công cụ này để kiểm tra loại và chương trình cơ sở của YubiKey. 
+Ngoài ra, bạn có thể sử dụng cài đặt mở rộng để chỉ định các tính năng khác, chẳng hạn như định cấu hình cảm ứng dài 3 giây.
+
+[Linux – Ubuntu Download](https://support.yubico.com/hc/en-us/articles/360016649039-Enabling-the-Yubico-PPA-on-Ubuntu)
+[Linux – AppImage Download](https://developers.yubico.com/yubikey-manager-qt/Releases/yubikey-manager-qt-latest-linux.AppImage) (May require installation of the pcscd package)
+[Linux – Source Code Download](https://developers.yubico.com/yubikey-manager-qt/Releases/yubikey-manager-qt-latest.tar.gz)
+[macOS Download](https://developers.yubico.com/yubikey-manager-qt/Releases/yubikey-manager-qt-latest-mac.pkg)
+[Windows (x64) Download](https://developers.yubico.com/yubikey-manager-qt/Releases/yubikey-manager-qt-latest-win64.exe)
+[Windows (x86) Download](https://developers.yubico.com/yubikey-manager-qt/Releases/yubikey-manager-qt-latest-win32.exe)
+
+Technical documentation
+[YubiKey Manager (ykman) CLI & GUI Guide](https://docs.yubico.com/ykman/)
